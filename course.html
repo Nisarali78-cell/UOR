@@ -1,0 +1,147 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University of Rasul Website Design</title>
+  <link rel="stylesheet" href="style.css">   
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <section class="sub-header">
+    <nav>
+      <a href="index.html"><img src="logo.jpg.webp" alt="logo"></a>
+      <div class="nav-links" id="nav-links">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="course.html">COURSE</a></li>
+          <li><a href="blog.html">BLOG</a></li>
+          <li><a href="Contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+      <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+    <h1>OUR COURSES</h1>
+  </section>
+ <!-- COURSE -->
+  <section class="course">
+  <h1>Courses We Offer</h1>
+  <p>The University of Rasul (UoR), also known as Punjab University of Technology - Rasul, offers a range of undergraduate programs in Eng and Technology.</p>
+</section>
+  <div class="row">
+    <!-- Degree Programs -->
+    <div class="course-col">
+      <h2>Degree Programs</h2>
+
+      <h4>Faculty of Engineering, Computing & Physical Sciences</h4>
+      <ul>
+        <li>BS Civil Engineering Technology</li>
+        <li>BS Computer Science</li>
+        <li>BS Artificial Intelligence</li>
+        <li>BS Software Engineering</li>
+        <li>BS Information Technology</li>
+      </ul>
+
+      <h4>Faculty of Business, Economics & Law</h4>
+      <ul>
+        <li>BBA</li>
+        <li>BS Hospitality</li>
+        <li>BS Commerce</li>
+        <li>LLB</li>
+        <li>BS Public Policy & Governance</li>
+        <li>BS Economics</li>
+      </ul></div>
+      <div class="course-col">
+      <h2>Degree Programs</h2>
+      <h4>Faculty of Health & Natural Sciences</h4>
+      <ul>
+        <li>BS Environmental Science</li>
+        <li>BS Statistics</li>
+        <li>BS Biotechnology</li>
+        <li>BS Chemistry</li>
+        <li>BS Microbiology</li>
+        <li>BS Medical Laboratory Technology</li>
+        <li>BS Physics</li>
+        <li>BS Zoology</li>
+        BS Mathematics
+      </ul>
+
+      <h4>Faculty of Social Sciences</h4>
+      <ul>
+        <li>BS English</li>
+        <li>BS Psychology</li>
+        <li>BS Political Science</li>
+        <li>BS International Relations</li>
+        <li>B.Ed (4 Years)</li>
+      </ul>
+    </div>
+
+    <!-- Intermediate Programs -->
+    <div class="course-col">
+      <h2>Intermediate Programs</h2>
+
+      <h3>Rasul College of Technology</h3>
+      <ul>
+        <li>DAE in Civil Technology</li>
+        <li>DAE in Ele Technology</li>
+        <li>DAE in Inf Technology</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- facilities -->
+ <section class="facilities">
+  <h1>Our Facilities</h1>
+  <p>
+    The University of Rasul provides a wide range of facilities to both staff and students. These include well-maintained hostels, transpor,  library ,support system...
+  </p>
+  <div class="row">
+    <div class="facilities-col">
+      <img src="image/uor1.png" alt="Library at University of Rasul">
+      <h3>World-Class Library</h3>
+      <p>The University of Rasul library is a modern and well-equipped facility with thousands of books. It provides students with a peaceful and academic environment for focused study.</p>
+    </div>
+    <div class="facilities-col">
+      <img src="image/uor2.png" alt="Cafeteria at University of Rasul">
+      <h3>Tasty & Healthy Food</h3>
+      <p>The University of Rasul cafeteria offers a clean and modern dining space for students. It serves a variety of healthy and delicious meals at affordable prices.</p>
+    </div>
+    <div class="facilities-col">
+      <img src="image/uor4.png" alt="Playground at University of Rasul">
+      <h3>Largest Playground</h3>
+      <p>The University of Rasul has the largest and most well-maintained playground on campus. It offers excellent facilities for football, athletics, and other outdoor sports.</p>
+    </div>
+  </div>
+</section>
+ 
+   <section class="footer" >
+    <h4>ABOUT US</h4>
+     <p>
+    The University of Rasul is dedicated to providing quality education with modern facilities and a practical approach. 
+     <br>Our mission is to empower students with the skills and knowledge...
+  </p>
+  <div class="icon">
+      <div class="icon">
+  <i class="fab fa-facebook-f"></i>
+  <i class="fab fa-twitter"></i>
+  <i class="fab fa-instagram"></i>
+  <i class="fab fa-linkedin-in"></i>
+    </div>
+<p>Made with <i class="fa fa-heart"></i> by Easy Tutorials</p>
+</section>
+  <!-- JavaScript for Toggle Menu -->
+  <script>
+    var navlinks = document.getElementById("nav-links");
+    function showMenu() {
+      navlinks.style.right = "0";
+    }
+
+    function hideMenu() {
+      navlinks.style.right = "-200px";
+    }
+  </script>
+</body>
+</html>
+
